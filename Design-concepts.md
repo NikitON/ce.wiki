@@ -1,1 +1,0 @@
-Ideas and plans
